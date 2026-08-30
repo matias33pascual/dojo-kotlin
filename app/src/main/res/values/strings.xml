@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Dojo-Kotlin</string>
+
+    <!-- Kata API: compartidos por densho/ y practice/ -->
+    <string name="kata_api_search_label">Pokémon name or ID</string>
+    <string name="kata_api_search_button">Search</string>
+    <string name="kata_api_error_fetch">Could not fetch the Pokémon</string>
+    <string name="kata_api_pokemon_title">#%1$d %2$s</string>
+    <string name="kata_api_pokemon_order">Order: %1$d</string>
+</resources>
